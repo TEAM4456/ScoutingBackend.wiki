@@ -23,3 +23,5 @@ returns a list of robot teams
 # NON-TBA ENDPOINTS
 
 ## /allopponents?teamid=<team id> or ?teamtag=frc<team id>
+
+returns a list of opponents for each event the team has been a part of
